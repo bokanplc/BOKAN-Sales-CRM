@@ -19,7 +19,8 @@ export default function ProformaWorkspace({organizationId,userId,onMessage}:{org
  const [requests,setRequests]=useState<Request[]>([]),[catalog,setCatalog]=useState<Catalog[]>([]),[terms,setTerms]=useState<Term[]>([]),[proformas,setProformas]=useState<PF[]>([]);
  const [busy,setBusy]=useState(false),[error,setError]=useState("");
  const [editing,setEditing]=useState<string|null>(null),[selectedRequest,setSelectedRequest]=useState<string|null>(null);
- const [form,setForm]=useState({number:"",date:today(),currency:"ETB",vatRate:"15",customer:"",tin:"",contact:"",notes:""});\n const [discountPercent,setDiscountPercent]=useState("0"),[withholdingEnabled,setWithholdingEnabled]=useState(true);
+ const [form,setForm]=useState({number:"",date:today(),currency:"ETB",vatRate:"15",customer:"",tin:"",contact:"",notes:""});
+ const [discountPercent,setDiscountPercent]=useState("0"),[withholdingEnabled,setWithholdingEnabled]=useState(true);
  const [items,setItems]=useState<Item[]>([{description:"",specification:"",quantity:1,unit_price:0}]);
  const [chosen,setChosen]=useState({validity:"",payment:"",delivery:"",transport:"",loading:""});
  const [custom,setCustom]=useState({validity:"",payment:"",delivery:"",transport:"",loading:""});
